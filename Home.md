@@ -19,7 +19,7 @@ Usuários: clientes e funcionários da pizzaria
 
 **5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto**
 
--Conhecer as necessidades do cliente
+-Conhecer as necessidades do cliente<br>
 -Definir os requisitos necessários para o App
 -Documentar todos os procedimentos
 -Escolher a metodologia de desenvolvimento
