@@ -14,15 +14,15 @@ o produto consiste em um sistema de pedidos para delivery ou retirada de uma piz
 	
 **4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto**
 
-Clientes: seriam as Pizzarias, que comprariam o software 
+Clientes: seriam as Pizzarias, que comprariam o software <br>
 Usuários: clientes e funcionários da pizzaria
 
 **5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto**
 
 -Conhecer as necessidades do cliente<br>
--Definir os requisitos necessários para o App
--Documentar todos os procedimentos
--Escolher a metodologia de desenvolvimento
+-Definir os requisitos necessários para o App<br>
+-Documentar todos os procedimentos<br>
+-Escolher a metodologia de desenvolvimento<br>
 -Testar as funcionalidades criadas
 
 
