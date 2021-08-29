@@ -25,6 +25,8 @@ Usuários: clientes e funcionários da pizzaria
 -Escolher a metodologia de desenvolvimento
 -Testar as funcionalidades criadas
 
+
+
 **6. Descreva quais recursos a equipe dispõe para este desenvolvimento**
 
 Celulares e computadores.
